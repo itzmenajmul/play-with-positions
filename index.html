@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PLAY WITH CSS POSITIONS</title>
+    <style>
+      .box {
+        height: 200px;
+        width: 200px;
+        text-align: center;
+        position: relative;
+      }
+      .boy {
+        z-index: 15;
+      }
+      .ring {
+        position: absolute;
+        top: 40px;
+        z-index: 10;
+      }
+      .water {
+        position: absolute;
+        top: 70px;
+      }
+    </style>
+  </head>
+  <body>
+    <section id="box-container">
+      <div class="box boy"><img src="./svgs/boy.svg" alt="boy" /></div>
+      <div class="box ring"><img src="./svgs/ring.svg" alt="ring" /></div>
+      <div class="box water"><img src="./svgs/water.svg" alt="water" /></div>
+    </section>
+  </body>
+</html>
